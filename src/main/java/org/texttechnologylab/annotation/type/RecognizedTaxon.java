@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Fri Jun 19 13:53:31 CEST 2026 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.annotation.type;
  
@@ -20,8 +20,8 @@ import org.apache.uima.jcas.cas.FSArray;
 
 
 /** Annotation type for recognized taxon mentions.
- * Updated by JCasGen Fri Jun 19 13:53:31 CEST 2026
- * XML source: /home/staff_homes/abrami/Projects/GitHub/UIMATypeSystem/target/jcasgen/typesystem.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class RecognizedTaxon extends Taxon {
  

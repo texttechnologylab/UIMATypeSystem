@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<typeSystemDescription xmlns="http://uima.apache.org/resourceSpecifier">
+
+    <name>TextTechnologyAnonymization</name>
+
+    <description>Types for quasi-identifier grouping in DUUI anonymization</description>
+
+    <version>1.0</version>
+
+    <vendor>Text Technology Lab</vendor>
+
+    <!--
+      QuasiIdentifierGroup.members points to the DKPro Anomaly type.
+      The Anomaly type system must be available at runtime, either through
+      the dkpro-core-api-anomaly-asl dependency (type auto-detection) or
+      by an explicit import below. Adjust the name to match your classpath.
+    -->
+
+
+    <imports>
+
+
+        <import name="desc.type.Anomalies"/>
+
+
+
+
+    </imports>
+
+    <types>
+
+        <typeDescription>
+
+            <name>org.texttechnologylab.annotation.QuasiIdentifierGroup</name>
+
+            <description>Group of quasi-identifiers that together may re-identify one person</description>
+
+            <supertypeName>uima.tcas.Annotation</supertypeName>
+
+            <features>
+
+                <featureDescription>
+
+                    <name>person</name>
+
+                    <description>Identifier of the person the group refers to</description>
+
+                    <rangeTypeName>uima.cas.String</rangeTypeName>
+
+                </featureDescription>
+
+                <featureDescription>
+
+                    <name>level</name>
+
+                    <description>Re-identification risk or anonymization level of the group</description>
+
+                    <rangeTypeName>uima.cas.String</rangeTypeName>
+
+                </featureDescription>
+
+                <featureDescription>
+
+                    <name>generalizations</name>
+
+                    <description>Generalizations applied to the group members</description>
+
+                    <rangeTypeName>uima.cas.String</rangeTypeName>
+
+                </featureDescription>
+
+                <featureDescription>
+
+                    <name>members</name>
+
+                    <description>Anomaly annotations that make up this quasi-identifier group</description>
+
+                    <rangeTypeName>uima.cas.FSArray</rangeTypeName>
+
+                    <elementType>de.tudarmstadt.ukp.dkpro.core.api.anomaly.type.Anomaly</elementType>
+
+                </featureDescription>
+
+            </features>
+
+        </typeDescription>
+
+    </types>
+
+</typeSystemDescription>

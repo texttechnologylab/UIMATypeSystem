@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Thu Oct 30 18:05:17 CET 2025 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.annotation;
  
@@ -22,8 +22,8 @@ import org.apache.uima.jcas.cas.AnnotationBase;
 
 
 /** Complexity Output
- * Updated by JCasGen Thu Oct 30 18:05:17 CET 2025
- * XML source: /nvme/projects/TTLab/UIMATypeSystem/target/jcasgen/typesystem.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class Complexity extends AnnotationBase {
  

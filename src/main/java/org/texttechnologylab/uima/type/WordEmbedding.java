@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Thu Oct 29 20:58:21 CET 2026 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.uima.type;
  
@@ -20,8 +20,8 @@ import org.apache.uima.jcas.tcas.Annotation;
 
 
 /** Vector of one word (token), e.g. from a spaCy, fastText or word2vec model. The span is the span of the token.
- * Updated by JCasGen Thu Oct 29 20:58:21 CET 2026
- * XML source: /tmp/claude-129622/-home-staff-homes-dbaumart-dev-git-duui-uima-duui-coh-metrix-paper-eval/fedf61c1-28e2-4768-b78f-993097470468/scratchpad/UIMATypeSystem-word-embedding/target/jcasgen/typesystem.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class WordEmbedding extends Embedding {
  

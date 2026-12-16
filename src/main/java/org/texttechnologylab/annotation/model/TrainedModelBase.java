@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Thu Apr 02 16:27:24 CEST 2026 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.annotation.model;
  
@@ -20,8 +20,8 @@ import org.apache.uima.jcas.cas.TOP;
 
 
 /** Base feature structure for storing a trained model artifact without text span offsets.
- * Updated by JCasGen Thu Apr 02 16:27:24 CEST 2026
- * XML source: D:/UniCode/Java/UIMATypeSystem/src/main/resources/desc/type/TrainedModel.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class TrainedModelBase extends TOP {
  

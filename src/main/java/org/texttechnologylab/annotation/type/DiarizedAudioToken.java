@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Fri Jan 16 18:07:07 CET 2026 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.annotation.type;
  
@@ -19,8 +19,8 @@ import org.apache.uima.jcas.JCasRegistry;
 
 
 /** Audio token with speaker information
- * Updated by JCasGen Fri Jan 16 18:07:07 CET 2026
- * XML source: /home/staff_homes/dbaumart/dev/git/UIMATypeSystem/target/jcasgen/typesystem.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class DiarizedAudioToken extends AudioToken {
  

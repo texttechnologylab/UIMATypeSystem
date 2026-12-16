@@ -1,7 +1,7 @@
 
 
    
-/* Apache UIMA v3 - First created by JCasGen Tue Aug 12 08:54:05 CEST 2025 */
+/* Apache UIMA v3 - First created by JCasGen Wed Dec 16 15:06:58 CET 2026 */
 
 package org.texttechnologylab.annotation.model;
  
@@ -19,8 +19,8 @@ import org.apache.uima.jcas.JCasRegistry;
 
 
 /** Essay Score Model Meta Data LLM with Prompts and all additional information
- * Updated by JCasGen Tue Aug 12 08:54:05 CEST 2025
- * XML source: /home/bagci/projects/UIMATypeSystem/target/jcasgen/typesystem.xml
+ * Updated by JCasGen Wed Dec 16 15:06:58 CET 2026
+ * XML source: /home/staff_homes/abrami/Projects/UIMATypeSystem/target/jcasgen/typesystem.xml
  * @generated */
 public class EssayScoreLLM extends EssayScoreModel {
  
