@@ -35,13 +35,18 @@ jobs:
       - name: JCas-Klassen & Javadoc generieren
         run: mvn generate-sources javadoc:javadoc
 
+      - name: JCas-Klassen & Javadoc generieren
+        run: |
+          mvn generate-sources
+          mvn javadoc:javadoc
+
       - name: GitHub Pages vorbereiten
         uses: actions/configure-pages@v5
 
       - name: Javadoc-Ordner hochladen
         uses: actions/upload-pages-artifact@v3
         with:
-          path: 'target/site/apidocs'
+          path: 'target/reports/apidocs'
 
       - name: Auf GitHub Pages veröffentlichen
         id: deployment
