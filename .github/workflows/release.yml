@@ -1,0 +1,54 @@
+name: Create Manual Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release-Version (z.B. 1.0.0)'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Maintainer-Permission check
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          PERM=$(gh api repos/${{ github.repository }}/collaborators/${{ github.actor }}/permission --jq .permission)
+          echo "Berechtigung von ${{ github.actor }}: $PERM"
+          if [[ "$PERM" != "admin" && "$PERM" != "maintain" ]]; then
+            echo "Error: Only Maintainer or Admins are allowed to start this workflow."
+            exit 1
+          fi
+
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Java 21
+        uses: actions/setup-java@v4
+        with:
+          java-version: '21'
+          distribution: 'temurin'
+          cache: 'maven'
+
+      - name: Set Version in pom.xml
+        run: mvn versions:set -DnewVersion=${{ github.event.inputs.version }} -DgenerateBackupPoms=false
+
+      - name: build and test
+        run: mvn clean package
+
+      - name: create Git Tag & GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: v${{ github.event.inputs.version }}
+          name: Release v${{ github.event.inputs.version }}
+          generate_release_notes: true
+          files: |
+            target/*.jar
+            !target/*-sources.jar
+            !target/*-javadoc.jar
