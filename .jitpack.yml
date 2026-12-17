@@ -8,7 +8,7 @@ before_install:
 install:
   - echo "Using Maven 3.9.3"
   - wget https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.3/apache-maven-3.9.3-bin.tar.gz
-  - tar -xvzf apache-maven-3.9.1-bin.tar.gz
+  - tar -xvzf apache-maven-3.9.3-bin.tar.gz
   - export M2_HOME=$PWD/apache-maven-3.9.3
   - export PATH=$M2_HOME/bin:$PATH
   - mvn -version
