@@ -3,6 +3,12 @@
   <component name="AdditionalModuleElements">
     <content url="file://$MODULE_DIR$" dumb="true">
       <sourceFolder url="file://$MODULE_DIR$/target/jcasgen" isTestSource="false" />
+      <excludeFolder url="file://$MODULE_DIR$/.idea/libraries" />
+      <excludeFolder url="file://$MODULE_DIR$/.settings" />
+      <excludeFolder url="file://$MODULE_DIR$/bin" />
+      <excludeFolder url="file://$MODULE_DIR$/bin/.idea" />
+      <excludeFolder url="file://$MODULE_DIR$/bin/.settings" />
+      <excludeFolder url="file://$MODULE_DIR$/bin/target" />
     </content>
   </component>
 </module>
