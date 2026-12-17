@@ -6,7 +6,7 @@
 
     <groupId>org.texttechnologylab.annotation</groupId>
     <artifactId>typesystem</artifactId>
-    <version>3.0.16</version>
+    <version>3.0.17</version>
 
     <licenses>
         <license>
@@ -88,12 +88,13 @@
             <url>http://zoidberg.ukp.informatik.tu-darmstadt.de/artifactory/public-model-releases-local</url>
         </repository>
     </repositories>
+
     <properties>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <maven.compiler.source>17</maven.compiler.source>
         <maven.compiler.target>17</maven.compiler.target>
         <dkpro.core.version>2.5.0</dkpro.core.version>
-        <uima.version>3.6.0</uima.version>
+        <uima.version>3.7.0</uima.version>
     </properties>
 
     <build>
@@ -118,16 +119,13 @@
                         <!--generate types dynamically -->
                         <groupId>org.apache.uima</groupId>
                         <artifactId>jcasgen-maven-plugin</artifactId>
-                        <version>3.6.0</version>
+                        <version>${uima.version}</version>
                         <configuration>
                             <limitToProject>true</limitToProject>
                             <typeSystemIncludes>
-<!--                                <include>src/main/resources/desc/type/TextTechnologyTypes.xml</include>-->
-                                    <include>src/main/resources/desc/**/*</include>
+                                <!--                                <include>src/main/resources/desc/type/TextTechnologyTypes.xml</include>-->
+                                <include>src/main/resources/desc/**/*</include>
                             </typeSystemIncludes>
-                            <outputDirectory>
-                                src/main/java/
-                            </outputDirectory>
                         </configuration>
                         <executions>
                             <execution>
@@ -136,6 +134,7 @@
                                 <goals>
                                     <goal>generate</goal>
                                 </goals>
+
                             </execution>
                         </executions>
                     </plugin>
@@ -207,13 +206,6 @@
             <artifactId>uimaj-tools</artifactId>
             <version>${uima.version}</version>
         </dependency>
-
-        <!--        <dependency>-->
-        <!--            <groupId>org.dkpro.core</groupId>-->
-        <!--            <artifactId>dkpro-core-asl</artifactId>-->
-        <!--            <version>${dkpro.core.version}</version>-->
-        <!--            <type>pom</type>-->
-        <!--        </dependency>-->
 
         <dependency>
             <groupId>org.dkpro.core</groupId>
@@ -288,6 +280,7 @@
             <artifactId>dkpro-core-api-resources-asl</artifactId>
             <version>${dkpro.core.version}</version>
         </dependency>
+
         <dependency>
             <groupId>org.junit.jupiter</groupId>
             <artifactId>junit-jupiter</artifactId>

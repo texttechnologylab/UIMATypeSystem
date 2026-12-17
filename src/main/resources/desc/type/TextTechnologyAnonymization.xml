@@ -18,11 +18,7 @@
 
 
     <imports>
-
-
         <import name="desc.type.Anomalies"/>
-
-
 
 
     </imports>
@@ -36,7 +32,6 @@
             <description>Group of quasi-identifiers that together may re-identify one person</description>
 
             <supertypeName>uima.tcas.Annotation</supertypeName>
-
             <features>
 
                 <featureDescription>

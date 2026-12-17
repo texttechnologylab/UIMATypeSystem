@@ -33,7 +33,7 @@ Requires Maven to be set-up for [authentication with GitHub Packages](https://do
   <dependency>
     <groupId>org.texttechnologylab.annotation</groupId>
     <artifactId>typesystem</artifactId>
-    <version>3.0.13</version>
+    <version>3.0.17</version>
   </dependency>
 </dependencies>
 
@@ -60,7 +60,7 @@ Requires Maven to be set-up for [authentication with GitHub Packages](https://do
  	<dependency>
 	   <groupId>com.github.texttechnologylab</groupId>
 	   <artifactId>UIMATypeSystem</artifactId>
-	   <version>3.0.13</version>
+	   <version>3.0.17</version>
 	 </dependency>
 </dependencies>
 ```
