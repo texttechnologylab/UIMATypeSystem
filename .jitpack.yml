@@ -2,14 +2,14 @@ jdk:
   - openjdk17
 
 before_install:
-  - sdk install maven 3.9.1
-  - sdk use maven 3.9.1
+  - sdk install maven 3.9.3
+  - sdk use maven 3.9.3
 
 install:
-  - echo "Using Maven 3.9.1"
-  - wget https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.1/apache-maven-3.9.1-bin.tar.gz
+  - echo "Using Maven 3.9.3"
+  - wget https://repo.maven.apache.org/maven2/org/apache/maven/apache-maven/3.9.3/apache-maven-3.9.3-bin.tar.gz
   - tar -xvzf apache-maven-3.9.1-bin.tar.gz
-  - export M2_HOME=$PWD/apache-maven-3.9.1
+  - export M2_HOME=$PWD/apache-maven-3.9.3
   - export PATH=$M2_HOME/bin:$PATH
   - mvn -version
   - mvn install -DskipTests
