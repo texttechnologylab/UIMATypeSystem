@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       version:
-        description: 'Release-Version (z.B. 1.0.0)'
+        description: 'Release-Version (z.B. v1.0.0)'
         required: true
         type: string
 
@@ -45,8 +45,8 @@ jobs:
       - name: create Git Tag & GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v${{ github.event.inputs.version }}
-          name: Release v${{ github.event.inputs.version }}
+          tag_name: ${{ github.event.inputs.version }}
+          name: Release ${{ github.event.inputs.version }}
           generate_release_notes: true
           files: |
             target/*.jar
